@@ -28,6 +28,11 @@ This project follows semantic versioning.
 
 ### Added
 
+- A patent-style plate of the hub (`docs/drawings/plate.svg`) with a numbered
+  key (`docs/drawings/README.md`), linked from `README.md`, and the "keep the
+  drawings current" rule in `AGENTS.md` and `CLAUDE.md` (Engineering
+  Constitution 1.57.0, ADR-0008). Planned parts are drawn dashed; the plate
+  shows no host name, address, or household device.
 - **First unattended reboot passed.** After `sudo reboot` on 2026-10-12 the
   host booted in 14 s, the `home-assistant` container started 14 s later on
   its `unless-stopped` policy, and about a minute after boot
