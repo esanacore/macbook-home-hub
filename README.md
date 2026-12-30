@@ -4,6 +4,10 @@
 [![Eric's Engineering Constitution](https://img.shields.io/badge/Eric's%20Engineering%20Constitution-Adopted-blue)](https://github.com/esanacore/engineering-constitution)
 <!-- CONSTITUTION_END -->
 
+The hub drawn on one page: [`docs/drawings/plate.svg`](docs/drawings/plate.svg), a
+patent-style plate with a numbered key in
+[`docs/drawings/README.md`](docs/drawings/README.md).
+
 Turning a 2015 12-inch Retina MacBook (`MacBook8,1`, fanless Core M Broadwell,
 8 GB soldered RAM, single USB-C) into a silent, always-on Linux tinkering box
 that doubles as a home-automation hub running Home Assistant in Docker.
